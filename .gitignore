@@ -1,0 +1,43 @@
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+
+# Django
+backend/db.sqlite3
+*.log
+
+# Flutter
+mobile/**/build/
+mobile/**/.dart_tool/
+
+# Environment variables (sensitive info)
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+backend/.env
+.dart_tool/
+build/
+
+# Uploaded files, including confidential requirements
+/backend/media/
+
+# Collected Django static files
+/backend/staticfiles/
+
+# Other environment files and local virtual environments
+.env.*
+!.env.example
+.venv/
+venv/
+
+# Python tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.env
+private_media/
+venv/
+__pycache__/

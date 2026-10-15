@@ -1,0 +1,24 @@
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+# Django
+backend/db.sqlite3
+*.log
+# Flutter
+mobile/**/build/
+mobile/**/.dart_tool/
+# Environment variables (sensitive info)
+.env
+# OS files
+.DS_Store
+Thumbs.db
+mobile/evalsmart_app/lib/services/subject_service.dart
+backend/.env
+backend/private_media/
+backend/media/
+.env.*
+!.env.example
+!.env.production.example
+.dart_tool/
+build/

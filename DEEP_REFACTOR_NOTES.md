@@ -1,0 +1,1 @@
+Feature-based structural split of large Flutter dashboard methods. Existing behavior/API calls are preserved; no admission feature fixes are intentionally included yet. .env is included by request for local use only and remains gitignored. Run backend/setup_backend.bat to recreate the machine-local venv and install requirements.

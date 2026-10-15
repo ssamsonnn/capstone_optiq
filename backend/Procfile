@@ -1,0 +1,1 @@
+web: gunicorn evalsmart_backend.wsgi:application

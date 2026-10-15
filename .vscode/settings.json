@@ -1,0 +1,16 @@
+{
+    "python-envs.defaultEnvManager": "ms-python.python:system",
+    "cmake.ignoreCMakeListsMissing": true,
+    "terminal.integrated.cwd": "${workspaceFolder}\\backend",
+    "terminal.integrated.profiles.windows": {
+        "PowerShell (Backend venv)": {
+            "source": "PowerShell",
+            "args": [
+                "-NoExit",
+                "-Command",
+                "& '${workspaceFolder}\\backend\\venv\\Scripts\\Activate.ps1'"
+            ]
+        }
+    },
+    "terminal.integrated.defaultProfile.windows": "PowerShell (Backend venv)"
+}
